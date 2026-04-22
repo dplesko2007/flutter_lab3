@@ -4,16 +4,19 @@ import 'package:flutter_lab3_app/styled_text.dart';
 const startAlignment = Alignment.topCenter;
 const endAlignment = Alignment.bottomCenter;
 class GradientContainer extends StatelessWidget {
-  const GradientContainer({super.key});
+  final colors1;
+  final colors2;
+  final colors3;
+  const GradientContainer(this.colors1, this.colors2, this.colors3, {super.key});
   @override
   Widget build (BuildContext context) {
     return Container(
       decoration: BoxDecoration(
         gradient: LinearGradient(
           colors: [
-            Colors.white,
-            Colors.blue,
-            Colors.red,
+            colors1,
+            colors2,
+            colors3,
           ],
           begin: startAlignment,
           end: endAlignment,
