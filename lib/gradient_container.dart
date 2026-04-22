@@ -7,8 +7,12 @@ class GradientContainer extends StatelessWidget {
   final colors1;
   final colors2;
   final colors3;
-  const GradientContainer(this.colors1, this.colors2, this.colors3, {super.key});
-  void rollDice() {}
+  GradientContainer(this.colors1, this.colors2, this.colors3, {super.key});
+  var activeDiceImage = 'assets/images/dice-1.png';
+  void rollDice() {
+    activeDiceImage = 'assets/images/dice-4.png';
+    print('Изменили картинку');
+  }
   @override
   Widget build (BuildContext context) {
     return Container(
@@ -27,7 +31,7 @@ class GradientContainer extends StatelessWidget {
         child: Column(
           mainAxisSize: MainAxisSize.min,
           children: [
-            Image.asset('assets/images/dice-1.png',
+            Image.asset(activeDiceImage,
             width: 300,
             ),
             const SizedBox(height: 20),
