@@ -5,11 +5,11 @@ void main() {
     const MaterialApp(
       debugShowCheckedModeBanner: false,
         home: (Scaffold(
-          // body: GradientContainer(
-          //   Colors.white,
-          //   Colors.blue,
-          //   Colors.red,
-          // ),
+          body: GradientContainer(
+          Colors.white,
+          Colors.blue,
+          Colors.red,
+          ),
         )),
       ),
     );
